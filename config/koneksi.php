@@ -1,6 +1,6 @@
 <?php
 // definisikan base URL untuk digunakan di seluruh HALAMAN
-$base_url = $base_url = "http://localhost:8000";
+ $base_url = "http://localhost:8000";
 
 
 $host    = "localhost";
